@@ -1,0 +1,6 @@
+@FİNAL_ÖDEVİ_HostAddress = http://localhost:5079
+
+GET {{FİNAL_ÖDEVİ_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
