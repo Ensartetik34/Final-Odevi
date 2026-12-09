@@ -3,7 +3,7 @@ using FİNAL_ÖDEVİ.DTOs;
 using FİNAL_ÖDEVİ.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-
+//update
 namespace FİNAL_ÖDEVİ.Controllers
 {
     [Route("api/[controller]")]
